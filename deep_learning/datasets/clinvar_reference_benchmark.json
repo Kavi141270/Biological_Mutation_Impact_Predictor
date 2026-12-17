@@ -1,0 +1,387 @@
+{
+  "datasetName": "ClinVar-Canonical-Reference + Educational Synthetic Benchmark (v1.0)",
+  "description": "Curated educational benchmark combining canonical GRCh38 coding sequences with documented benign/pathogenic archetypes and explicitly labeled synthetic VUS/benign balancing records.",
+  "licenseAndAttribution": "Public GRCh38 reference coding coordinates & ClinVar-inspired variant archetypes paired with clearly tagged synthetic educational examples. Not clinically validated.",
+  "samples": [
+    {
+      "id": "CV-TP53-R175H",
+      "source": "ClinVar-Canonical-Reference",
+      "labelMeaning": "High / Potentially Damaging (Pathogenic loss of Zn-binding structural fold)",
+      "label": 2,
+      "input": {
+        "mutationId": "CV-TP53-R175H",
+        "geneName": "TP53",
+        "referenceSequence": "ATGGAGGAGCCGCAGTCAGATCCTAGCGTCGAGCCCCCTCTGAGTCAGGAAACATTTTCAGACCTATGGAAACTACTTCCTGAAAACAACGTTCTGTCCCCCTTGCCGTCCCAAGCAATGGATGATTTGATGCTGTCCCCGGACGATATTGAACAATGGTTCACTGAAGACCCAGGTGAAGATGAAGCTCCCAGAATGCCAGAGGCTGCTCCCCCC",
+        "mutatedSequence": "ATGGAGGAGCCGCAGTCAGATCCTAGCGTCGAGCCCCCTCTGAGTCAGGAAACATTTTCAGACCTATGGAAACTACTTCCTGAAAACAACGTTCTGTCCCCCTTGCCGTCCCAAGCAATGGATGATTTGATGCTGTCCCCGGACGATATTGAACAATGGTTCACTGAAGACCCAGGTGAAGATGAAGCTCCCAGAATGCCAGAGGCTGCTCCCCCC",
+        "mutationPosition": 52,
+        "referenceNucleotide": "G",
+        "alternateNucleotide": "A",
+        "mutationType": "Missense",
+        "annotation": "DNA-binding domain structural zinc-coordination residue",
+        "conservationScore": 0.96,
+        "alleleFrequency": 0.00001
+      }
+    },
+    {
+      "id": "CV-BRAF-V600E",
+      "source": "ClinVar-Canonical-Reference",
+      "labelMeaning": "High / Potentially Damaging (Kinase activation loop constitutive activation)",
+      "label": 2,
+      "input": {
+        "mutationId": "CV-BRAF-V600E",
+        "geneName": "BRAF",
+        "referenceSequence": "ATAGGTGATTTTGGTCTAGCTACAGTGAAATCTCGATGGAGTGGGTCCCATCAGTTTGAACAGTTGTCTGGATCCATTTTGTGGATGGTAAGAATTGAGGCTATTTTTCCACTGATTAAATTTTTGGCCCTGAGATGCTGCTGAGTTACTAGAAAGTCATTGAAGGTCTCAACTATAGTATTTTCATAG",
+        "mutatedSequence": "ATAGGTGATTTTGGTCTAGCTACAGAGAAATCTCGATGGAGTGGGTCCCATCAGTTTGAACAGTTGTCTGGATCCATTTTGTGGATGGTAAGAATTGAGGCTATTTTTCCACTGATTAAATTTTTGGCCCTGAGATGCTGCTGAGTTACTAGAAAGTCATTGAAGGTCTCAACTATAGTATTTTCATAG",
+        "mutationPosition": 26,
+        "referenceNucleotide": "T",
+        "alternateNucleotide": "A",
+        "mutationType": "Missense",
+        "annotation": "Kinase activation loop catalytic motif",
+        "conservationScore": 0.98,
+        "alleleFrequency": 0.00001
+      }
+    },
+    {
+      "id": "CV-BRCA1-185delAG",
+      "source": "ClinVar-Canonical-Reference",
+      "labelMeaning": "High / Potentially Damaging (Frameshift truncation in RING domain)",
+      "label": 2,
+      "input": {
+        "mutationId": "CV-BRCA1-185delAG",
+        "geneName": "BRCA1",
+        "referenceSequence": "ATGGATTTATCTGCTCTTCGCGTTGAAGAAGTACAAAATGTCATTAATGCTATGCAGAAAATCTTAGAGTGTCCCATCTGTCTGGAGTTGATCAAGGAACCTGTCTCCACAAAGTGTGACCACATATTTTGCAAATTTTGCATGCTGAAACTTCTCAACCAGAAGAAAGGGCCTTCACAGTGTCCTTTATGTAAGAATGATATAACCAAAAGG",
+        "mutatedSequence": "ATGGATTTATCTGCTCTTCGCGTTGAAGAAGTACAAAATGTCATTAATGCTATGCAGAAAATCTTAGTGTCCCATCTGTCTGGAGTTGATCAAGGAACCTGTCTCCACAAAGTGTGACCACATATTTTGCAAATTTTGCATGCTGAAACTTCTCAACCAGAAGAAAGGGCCTTCACAGTGTCCTTTATGTAAGAATGATATAACCAAAAGG",
+        "mutationPosition": 68,
+        "referenceNucleotide": "AG",
+        "alternateNucleotide": "-",
+        "mutationType": "Frameshift Deletion",
+        "annotation": "RING zinc finger domain truncation",
+        "conservationScore": 0.95,
+        "alleleFrequency": 0.00002
+      }
+    },
+    {
+      "id": "CV-TP53-STOP",
+      "source": "ClinVar-Canonical-Reference",
+      "labelMeaning": "High / Potentially Damaging (Premature stop-gain nonsense truncation)",
+      "label": 2,
+      "input": {
+        "mutationId": "CV-TP53-STOP",
+        "geneName": "TP53",
+        "referenceSequence": "CCGAGTGGAAGGAAATTTGCGTGTGGAGTATTTGGATGACAGAAACACTTTTCGACATAGTGTGGTGGTGCCCTATGAGCCGCCTGAGGTTGGCTCTGACTGTACCACCATCCACTACAACTACATGTGTAACAGTTCCTGCATGGGCGGCATGAACCGGAGGCCCATCCTCACCATCATCACACTGGAAGACTCCAGTGGTAATCTACTGGGACGG",
+        "mutatedSequence": "CCGAGTGGAAGGAAATTTGCGTGTGGAGTATTTGGATGACAGAAACACTTTTCGACATAGTGTGGTGGTGCCCTATGAGCCGCCTGAGGTTGGCTCTGACTGTACCACCATCCACTACAACTACATGTGTAACAGTTCCTGCATGGGCGGCATGAACCGGAGGCCCATCCTCACCATCATCACACTGGAAGACTCCAGTGGTAATCTACTGGGACGG",
+        "mutationPosition": 61,
+        "referenceNucleotide": "C",
+        "alternateNucleotide": "T",
+        "mutationType": "Nonsense",
+        "annotation": "DNA-binding core domain premature stop codon",
+        "conservationScore": 0.94,
+        "alleleFrequency": 0.00001
+      }
+    },
+    {
+      "id": "CV-KRAS-G12D",
+      "source": "ClinVar-Canonical-Reference",
+      "labelMeaning": "High / Potentially Damaging (GTPase P-loop catalytic locking)",
+      "label": 2,
+      "input": {
+        "mutationId": "CV-KRAS-G12D",
+        "geneName": "KRAS",
+        "referenceSequence": "ATGACTGAATATAAACTTGTGGTAGTTGGAGCTGGTGGCGTAGGCAAGAGTGCCTTGACGATACAGCTAATTCAGAATCATTTTGTGGACGAATATGATCCAACAATAGAGGATTCCTACAGGAAGCAAGTAGTAATTGATGGAGAAACCTGTCTCTTGGATATTCTCGACACAGCAGGTCAAGAGGAGTACAGTGCAATGAGGGACCAGTACATGAGG",
+        "mutatedSequence": "ATGACTGAATATAAACTTGTGGTAGTTGGAGCTGATGGCGTAGGCAAGAGTGCCTTGACGATACAGCTAATTCAGAATCATTTTGTGGACGAATATGATCCAACAATAGAGGATTCCTACAGGAAGCAAGTAGTAATTGATGGAGAAACCTGTCTCTTGGATATTCTCGACACAGCAGGTCAAGAGGAGTACAGTGCAATGAGGGACCAGTACATGAGG",
+        "mutationPosition": 35,
+        "referenceNucleotide": "G",
+        "alternateNucleotide": "A",
+        "mutationType": "Missense",
+        "annotation": "GTPase P-loop active site",
+        "conservationScore": 0.99,
+        "alleleFrequency": 0.00001
+      }
+    },
+    {
+      "id": "SYN-SPLICE-DMG",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "High / Potentially Damaging (Synthetic canonical donor splice motif disruption)",
+      "label": 2,
+      "input": {
+        "mutationId": "SYN-SPLICE-DMG",
+        "geneName": "CFTR",
+        "referenceSequence": "ATGCAGAGGTCGCCTCTGGAAAAGGCCAGCGTTGTCTCCAAACTTTTTTTCAGCTGGACCAGACCAATTTTGAGGAAAGGATACAGACAGCGCCTGGAATTGTCAGACATATACCAAATCCCTTCTGTTGATTCTGCTGACAATCTATCTGAAAAATTGGAAAGAGAATGGGATAGAGAGCTGGCTTCAAAGAAAAATCCTAAACTCATTAATGCC",
+        "mutatedSequence": "ATGCAGAGGTCGCCTCTGGAAAAGGCCAGCGTTGTCTCCAAACTTTTTTTCAGCTGGACCAGACCAATTTTGAGGAAAGGATACAGACAGCGCCTGGAATTGTCAGACATATACCAAATCCCTTCTGTTGATTCTGCTGACAATCTATCTGAAAAATTGGAAAGAGAATGGGATAGAGAGCTGGCTTCAAAGAAAAATCCTAAACTCATTAATGCC",
+        "mutationPosition": 49,
+        "referenceNucleotide": "G",
+        "alternateNucleotide": "T",
+        "mutationType": "Splice Site",
+        "annotation": "Canonical splice donor junction motif",
+        "conservationScore": 0.91,
+        "alleleFrequency": 0.00003
+      }
+    },
+    {
+      "id": "SYN-FS-INS",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "High / Potentially Damaging (Synthetic single-nucleotide frameshift insertion)",
+      "label": 2,
+      "input": {
+        "mutationId": "SYN-FS-INS",
+        "geneName": "APC",
+        "referenceSequence": "ATGGCTGCAGCTTCATATGATCAGTTGTTAAAGCAAGTTGAGGCACTGAAGATGGAGAACTCAAATCTTCGACAAGAGCTAGAAGATAATTCCAATCATCTTACAAAACTGGAAACTGAGGCATCTAATATGAAGGAAGTACTTAAACAACTACAAGGAAGTATTGAAGATGAAGCTATGGCTTCTTCTGGACAGATTGATTTATTAGAGCGTCTT",
+        "mutatedSequence": "ATGGCTGCAGCTTCATATGATCAGTTGTTAAAGCAAGTTGAGGCAATTGAAGATGGAGAACTCAAATCTTCGACAAGAGCTAGAAGATAATTCCAATCATCTTACAAAACTGGAAACTGAGGCATCTAATATGAAGGAAGTACTTAAACAACTACAAGGAAGTATTGAAGATGAAGCTATGGCTTCTTCTGGACAGATTGATTTATTAGAGCGTCTT",
+        "mutationPosition": 46,
+        "referenceNucleotide": "A",
+        "alternateNucleotide": "AT",
+        "mutationType": "Frameshift Insertion",
+        "annotation": "Oligomerization domain frameshift",
+        "conservationScore": 0.9,
+        "alleleFrequency": 0.00001
+      }
+    },
+    {
+      "id": "CV-EGFR-L858R",
+      "source": "ClinVar-Canonical-Reference",
+      "labelMeaning": "High / Potentially Damaging (Tyrosine kinase domain catalytic activation)",
+      "label": 2,
+      "input": {
+        "mutationId": "CV-EGFR-L858R",
+        "geneName": "EGFR",
+        "referenceSequence": "ATCACAGATTTTGGGCTGGCCAAACTGCTGGGTGCGGAAGAGAAAGAATACCATGCAGAAGGAGGCAAAGTGCCTATCAAGTGGATGGCATTGGAATCAATTTTACACAGAATCTATACCCACCAGAGTGATGTCTGGAGCTACGGTGTTACCGTTTGGGAGTTGATGACCTTTGGATCCAAGCCATATGACGGAATCCCTGCCAGCGAGATCTCCTCC",
+        "mutatedSequence": "ATCACAGATTTTGGGCTGGCCAAACTGCTGGGTGCGGAAGAGAAAGAATACCATGCAGAAGGAGGCAAAGTGCCTATCAAGTGGATGGCATTGGAATCAATTTTACACAGAATCTATACCCACCAGAGTGATGTCTGGAGCTACGGTGTTACCGTTTGGGAGTTGATGACCTTTGGATCCAAGCCATATGACGGAATCCCTGCCAGCGAGATCTCCTCC",
+        "mutationPosition": 14,
+        "referenceNucleotide": "T",
+        "alternateNucleotide": "G",
+        "mutationType": "Missense",
+        "annotation": "Tyrosine kinase catalytic domain",
+        "conservationScore": 0.95,
+        "alleleFrequency": 0.00002
+      }
+    },
+    {
+      "id": "SYN-VUS-BRCA2-1",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "Uncertain Functional Impact (VUS moderate physicochemical missense outside core pocket)",
+      "label": 1,
+      "input": {
+        "mutationId": "SYN-VUS-BRCA2-1",
+        "geneName": "BRCA2",
+        "referenceSequence": "ATGCCTATTGGATCCAAAGAGAGGCCAACATTTTTTGAAATTTTTAAGACACGCTGCAACAAAGCAGATTTAGGACCAATAAGTCTTAATTGGTTTGAAGAACTTTCTTCAGAAGCTCCACCCTATAATTCTGAACCTGCAGAAGAATCTGAACATAAAAACAACAATTACGAACCAAACCTATTTAAAACTCCACAAAGGAAACCATCTTATAATCAG",
+        "mutatedSequence": "ATGCCTATTGGATCCAAAGAGAGGCCAACATTTTTTGAAATTTTTAAGACACGCTGCAACAAAGCAGATTTAGGATCAATAAGTCTTAATTGGTTTGAAGAACTTTCTTCAGAAGCTCCACCCTATAATTCTGAACCTGCAGAAGAATCTGAACATAAAAACAACAATTACGAACCAAACCTATTTAAAACTCCACAAAGGAAACCATCTTATAATCAG",
+        "mutationPosition": 76,
+        "referenceNucleotide": "C",
+        "alternateNucleotide": "T",
+        "mutationType": "Missense",
+        "annotation": "Uncertain significance repeat region",
+        "conservationScore": 0.56,
+        "alleleFrequency": 0.0004
+      }
+    },
+    {
+      "id": "SYN-VUS-ATM-2",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "Uncertain Functional Impact (VUS conservative-to-moderate surface substitution)",
+      "label": 1,
+      "input": {
+        "mutationId": "SYN-VUS-ATM-2",
+        "geneName": "ATM",
+        "referenceSequence": "ATGAGTCTAGTACTTAATGATCTGCTTATCTGCTGCCGTCAACTAGAACATGATAGAGCTACAGAACGAAAGAAAGAAGTTGAGAAATTTAAGCGCCTGATTCGAGATCCTGAAACAATTAAACATCTAGATCGGCATTCAGATTCCAAACAAGGAAAATATTTGAATTGGGATGCTGTTTTTAGATTTTTACAGAAATATATTCAGAAAGAAACAGAATGT",
+        "mutatedSequence": "ATGAGTCTAGTACTTAATGATCTGCTTATCTGCTGCCGTCAACTAGAACATGATAGAGCTACAGAACGAAAGAAAGAAGTTGAGAAATTTAAGCGCCTGATTCGAGATCCTGAAACAATTAAACATCTAGATCGGCATTCAGATTCCAAACAAGGAAAATATTTGAATTGGGATGCTGTTTTTAGATTTTTACAGAAATATATTCAGAAAGAAACAGAATGT",
+        "mutationPosition": 85,
+        "referenceNucleotide": "G",
+        "alternateNucleotide": "A",
+        "mutationType": "Missense",
+        "annotation": "Linker scaffold segment",
+        "conservationScore": 0.52,
+        "alleleFrequency": 0.0003
+      }
+    },
+    {
+      "id": "SYN-VUS-INFRAME",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "Uncertain Functional Impact (In-frame 3-bp deletion in flexible loop)",
+      "label": 1,
+      "input": {
+        "mutationId": "SYN-VUS-INFRAME",
+        "geneName": "PTEN",
+        "referenceSequence": "ATGACAGCCATCATCAAAGAGATCGTTAGCAGAAACAAAAGGAGATATCAAGAGGATGGATTCGACTTAGACTTGACCTATATTTATCCAAACATTATTGCTATGGGATTTCCTGCAGAAAGACTTGAAGGCGTATACAGGAACAATATTGATGATGTAGTAAGGTTTTTGGATTCAAAGCATAAAAACCATTACAAGATATACAATCTTTGTGCTGAAAGA",
+        "mutatedSequence": "ATGACAGCCATCATCAAAGAGATCGTTAGCAGAAACAAAAGGAGATATCAAGAGGATTTCGACTTAGACTTGACCTATATTTATCCAAACATTATTGCTATGGGATTTCCTGCAGAAAGACTTGAAGGCGTATACAGGAACAATATTGATGATGTAGTAAGGTTTTTGGATTCAAAGCATAAAAACCATTACAAGATATACAATCTTTGTGCTGAAAGA",
+        "mutationPosition": 58,
+        "referenceNucleotide": "GGA",
+        "alternateNucleotide": "-",
+        "mutationType": "In-Frame Deletion",
+        "annotation": "Flexible C2 loop region",
+        "conservationScore": 0.61,
+        "alleleFrequency": 0.0001
+      }
+    },
+    {
+      "id": "SYN-VUS-CHEK2",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "Uncertain Functional Impact (Moderate missense in FHA flanking region)",
+      "label": 1,
+      "input": {
+        "mutationId": "SYN-VUS-CHEK2",
+        "geneName": "CHEK2",
+        "referenceSequence": "ATGTCTCGGGAGTCGGATGTTGAGGCTCAGCAGTCTCATGGCAGCAGTGCCTGTTCACAGCCCCATGGCAGCGTTACCCAGTCCCAAGGCTCCTCCTCACAGTCCCAGGGCATATCCAGCTCCTCTACCAGCACGATGCCAAACTCCAGCCAGTCCTCTCACTCCAGCTCTGGGACACTGAGCTCCTTAGAGACAGTGTCCACTCAGGAACTCTATTCT",
+        "mutatedSequence": "ATGTCTCGGGAGTCGGATGTTGAGGCTCAGCAGTCTCATGGCAGCAGTGCCTGTTCACAGCCCCATGGCAGCGTTACCCAGTCCCAAGGCGCCTCCTCACAGTCCCAGGGCATATCCAGCTCCTCTACCAGCACGATGCCAAACTCCAGCCAGTCCTCTCACTCCAGCTCTGGGACACTGAGCTCCTTAGAGACAGTGTCCACTCAGGAACTCTATTCT",
+        "mutationPosition": 91,
+        "referenceNucleotide": "C",
+        "alternateNucleotide": "G",
+        "mutationType": "Missense",
+        "annotation": "SCD disordered regulatory tail",
+        "conservationScore": 0.49,
+        "alleleFrequency": 0.0008
+      }
+    },
+    {
+      "id": "SYN-VUS-PAH",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "Uncertain Functional Impact (Conservative polar missense with sparse evidence)",
+      "label": 1,
+      "input": {
+        "mutationId": "SYN-VUS-PAH",
+        "geneName": "PAH",
+        "referenceSequence": "ATGTCCACTGCGGTCCTGGAAAACCCAGGCTTGGGCAGGAAACTCTCTGACTTTGGACAGGAAACAAGCTATATTGAAGACAACTGCAATCAAAATGGTGCCATATCACTGATCTTCTCACTCAAAGAAGAAGTTGGTGCATTGGCCAAAGTATTGCGCTTATTTGAGGAGAATGATGTAAACCTGACCCACATTGAATCTAGACCTTCTCGTTTAAAGAAA",
+        "mutatedSequence": "ATGTCCACTGCGGTCCTGGAAAACCCAGGCTTGGGCAGGAAACTCTCTGACTTTGGACAGGAAACAGGCTATATTGAAGACAACTGCAATCAAAATGGTGCCATATCACTGATCTTCTCACTCAAAGAAGAAGTTGGTGCATTGGCCAAAGTATTGCGCTTATTTGAGGAGAATGATGTAAACCTGACCCACATTGAATCTAGACCTTCTCGTTTAAAGAAA",
+        "mutationPosition": 67,
+        "referenceNucleotide": "A",
+        "alternateNucleotide": "G",
+        "mutationType": "Missense",
+        "annotation": "Regulatory oligomer interface",
+        "conservationScore": 0.58,
+        "alleleFrequency": 0.0002
+      }
+    },
+    {
+      "id": "SYN-VUS-MSH2",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "Uncertain Functional Impact (Variant of uncertain significance in connector domain)",
+      "label": 1,
+      "input": {
+        "mutationId": "SYN-VUS-MSH2",
+        "geneName": "MSH2",
+        "referenceSequence": "ATGGCGGTGCAGCCGAAGGAGACGCTGCAGTTGGAGAGCGCGGCCGAGGTCGGCTTCGTGCGCTTCTTTCAGGGCATGCCGGAGAAGCCGACCACCACAGTGCGCCTTTTCGACCGGGGCGACTTCTATACGGCGCACGGCGAGGACGCGCTGCTGGCCGCCCGGGAGGTGTTCAAGACCCAGGGGGTGATCAAGTACATGGGGCCGGCAGGAGCAAAGAAT",
+        "mutatedSequence": "ATGGCGGTGCAGCCGAAGGAGACGCTGCAGTTGGAGAGCGCGGCCGAGGTCGGCTTCGTGCGCTTCTTTCAGGGCATGCCGGAGAAGCCGACCACCACAGTGCGCCTTTTCGACCGGGGCGACTTCTATACGGCGCACGGCGAGGACGCGCTGCTGGCCGCCCGGGAGGTGTTCAAGACCCAGGGGGTGATCAAGTACATGGGGCCGGCAGGAGCAAAGAAT",
+        "mutationPosition": 103,
+        "referenceNucleotide": "T",
+        "alternateNucleotide": "C",
+        "mutationType": "Missense",
+        "annotation": "Connector domain surface residue",
+        "conservationScore": 0.55,
+        "alleleFrequency": 0.0005
+      }
+    },
+    {
+      "id": "CV-TP53-P72R-SYN",
+      "source": "ClinVar-Canonical-Reference",
+      "labelMeaning": "Low / Likely Benign (Common synonymous polymorphism)",
+      "label": 0,
+      "input": {
+        "mutationId": "CV-TP53-P72R-SYN",
+        "geneName": "TP53",
+        "referenceSequence": "ATGGAGGAGCCGCAGTCAGATCCTAGCGTCGAGCCCCCTCTGAGTCAGGAAACATTTTCAGACCTATGGAAACTACTTCCTGAAAACAACGTTCTGTCCCCCTTGCCGTCCCAAGCAATGGATGATTTGATGCTGTCCCCGGACGATATTGAACAATGGTTCACTGAAGACCCAGGTGAAGATGAAGCTCCCAGAATGCCAGAGGCTGCTCCCCCC",
+        "mutatedSequence": "ATGGAGGAGCCGCATTCAGATCCTAGCGTCGAGCCCCCTCTGAGTCAGGAAACATTTTCAGACCTATGGAAACTACTTCCTGAAAACAACGTTCTGTCCCCCTTGCCGTCCCAAGCAATGGATGATTTGATGCTGTCCCCGGACGATATTGAACAATGGTTCACTGAAGACCCAGGTGAAGATGAAGCTCCCAGAATGCCAGAGGCTGCTCCCCCC",
+        "mutationPosition": 15,
+        "referenceNucleotide": "C",
+        "alternateNucleotide": "T",
+        "mutationType": "Synonymous",
+        "annotation": "Benign common coding polymorphism",
+        "conservationScore": 0.14,
+        "alleleFrequency": 0.18
+      }
+    },
+    {
+      "id": "SYN-BENIGN-BRCA1",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "Low / Likely Benign (Wobble-base synonymous variant)",
+      "label": 0,
+      "input": {
+        "mutationId": "SYN-BENIGN-BRCA1",
+        "geneName": "BRCA1",
+        "referenceSequence": "ATGGATTTATCTGCTCTTCGCGTTGAAGAAGTACAAAATGTCATTAATGCTATGCAGAAAATCTTAGAGTGTCCCATCTGTCTGGAGTTGATCAAGGAACCTGTCTCCACAAAGTGTGACCACATATTTTGCAAATTTTGCATGCTGAAACTTCTCAACCAGAAGAAAGGGCCTTCACAGTGTCCTTTATGTAAGAATGATATAACCAAAAGG",
+        "mutatedSequence": "ATGGATTTATCTGCTCTTCGCGTTGAAGAAGTACAAAATGTCATTAATGCTATGCAGAAAATCTTAGAGTGTCCCATCTGTCTGGAGTTGATCAAGGAACCTGTCTCCACAAAGTGTGACCACATATTTTGCAAATTTTGCATGCTGAAACTTCTCAACCAGAAGAAAGGGCCTTCACAGTGTCCTTTATGTAAGAATGATATAACCAAAAGG",
+        "mutationPosition": 18,
+        "referenceNucleotide": "C",
+        "alternateNucleotide": "T",
+        "mutationType": "Synonymous",
+        "annotation": "Benign synonymous polymorphism",
+        "conservationScore": 0.12,
+        "alleleFrequency": 0.25
+      }
+    },
+    {
+      "id": "SYN-BENIGN-EGFR",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "Low / Likely Benign (Silent third-position codon transition)",
+      "label": 0,
+      "input": {
+        "mutationId": "SYN-BENIGN-EGFR",
+        "geneName": "EGFR",
+        "referenceSequence": "ATCACAGATTTTGGGCTGGCCAAACTGCTGGGTGCGGAAGAGAAAGAATACCATGCAGAAGGAGGCAAAGTGCCTATCAAGTGGATGGCATTGGAATCAATTTTACACAGAATCTATACCCACCAGAGTGATGTCTGGAGCTACGGTGTTACCGTTTGGGAGTTGATGACCTTTGGATCCAAGCCATATGACGGAATCCCTGCCAGCGAGATCTCCTCC",
+        "mutatedSequence": "ATCACAGATTTTGGGCTGGCCAAACTGCTGGGTGCGGAAGAGAAAGAATACCATGCAGAAGGAGGCAAAGTGCCTATCAAGTGGATGGCATTGGAATCAATTTTACACAGAATCTATACCCACCAGAGTGATGTCTGGAGCTACGGTGTTACCGTTTGGGAGTTGATGACCTTTGGATCCAAGCCATATGACGGAATCCCTGCCAGCGAGATCTCCTCC",
+        "mutationPosition": 24,
+        "referenceNucleotide": "G",
+        "alternateNucleotide": "A",
+        "mutationType": "Synonymous",
+        "annotation": "Common silent polymorphism",
+        "conservationScore": 0.18,
+        "alleleFrequency": 0.12
+      }
+    },
+    {
+      "id": "SYN-BENIGN-HBB",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "Low / Likely Benign (Synonymous neutral codon change)",
+      "label": 0,
+      "input": {
+        "mutationId": "SYN-BENIGN-HBB",
+        "geneName": "HBB",
+        "referenceSequence": "ATGGTGCATCTGACTCCTGAGGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATGAAGTTGGTGGTGAGGCCCTGGGCAGGCTGCTGGTGGTCTACCCTTGGACCCAGAGGTTCTTTGAGTCCTTTGGGGATCTGTCCACTCCTGATGCTGTTATGGGCAACCCTAAGGTGAAGGCTCATGGCAAGAAAGTGCTCGGTGCCTTTAGTGAT",
+        "mutatedSequence": "ATGGTGCATCTGACTCCTGATGAGAAGTCTGCCGTTACTGCCCTGTGGGGCAAGGTGAACGTGGATGAAGTTGGTGGTGAGGCCCTGGGCAGGCTGCTGGTGGTCTACCCTTGGACCCAGAGGTTCTTTGAGTCCTTTGGGGATCTGTCCACTCCTGATGCTGTTATGGGCAACCCTAAGGTGAAGGCTCATGGCAAGAAAGTGCTCGGTGCCTTTAGTGAT",
+        "mutationPosition": 21,
+        "referenceNucleotide": "C",
+        "alternateNucleotide": "T",
+        "mutationType": "Synonymous",
+        "annotation": "Benign neutral synonymous site",
+        "conservationScore": 0.15,
+        "alleleFrequency": 0.09
+      }
+    },
+    {
+      "id": "SYN-BENIGN-NONCOD",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "Low / Likely Benign (Non-coding intronic benign polymorphism)",
+      "label": 0,
+      "input": {
+        "mutationId": "SYN-BENIGN-NONCOD",
+        "geneName": "CFTR",
+        "referenceSequence": "ATGCAGAGGTCGCCTCTGGAAAAGGCCAGCGTTGTCTCCAAACTTTTTTTCAGCTGGACCAGACCAATTTTGAGGAAAGGATACAGACAGCGCCTGGAATTGTCAGACATATACCAAATCCCTTCTGTTGATTCTGCTGACAATCTATCTGAAAAATTGGAAAGAGAATGGGATAGAGAGCTGGCTTCAAAGAAAAATCCTAAACTCATTAATGCC",
+        "mutatedSequence": "ATGCAGAGGTCGCCTCTGGAAAAGGCCAGCGTTGTCTCCAAACTTTTTTTCAGCTGGACCAGACCAATTTTGAGGAAAGGATACAGACAGCGCCTGGAATTGTCAGACATGTACCAAATCCCTTCTGTTGATTCTGCTGACAATCTATCTGAAAAATTGGAAAGAGAATGGGATAGAGAGCTGGCTTCAAAGAAAAATCCTAAACTCATTAATGCC",
+        "mutationPosition": 111,
+        "referenceNucleotide": "A",
+        "alternateNucleotide": "G",
+        "mutationType": "Non-Coding",
+        "annotation": "Deep intronic benign polymorphism",
+        "conservationScore": 0.1,
+        "alleleFrequency": 0.31
+      }
+    },
+    {
+      "id": "SYN-BENIGN-CONSERV",
+      "source": "Synthetic-Educational-Demo",
+      "labelMeaning": "Low / Likely Benign (Synonymous benign exon variant)",
+      "label": 0,
+      "input": {
+        "mutationId": "SYN-BENIGN-CONSERV",
+        "geneName": "KRAS",
+        "referenceSequence": "ATGACTGAATATAAACTTGTGGTAGTTGGAGCTGGTGGCGTAGGCAAGAGTGCCTTGACGATACAGCTAATTCAGAATCATTTTGTGGACGAATATGATCCAACAATAGAGGATTCCTACAGGAAGCAAGTAGTAATTGATGGAGAAACCTGTCTCTTGGATATTCTCGACACAGCAGGTCAAGAGGAGTACAGTGCAATGAGGGACCAGTACATGAGG",
+        "mutatedSequence": "ATGACTGAATATAAACTTGTGGTAGTTGGAGCTGGTGGCGTCGGCAAGAGTGCCTTGACGATACAGCTAATTCAGAATCATTTTGTGGACGAATATGATCCAACAATAGAGGATTCCTACAGGAAGCAAGTAGTAATTGATGGAGAAACCTGTCTCTTGGATATTCTCGACACAGCAGGTCAAGAGGAGTACAGTGCAATGAGGGACCAGTACATGAGG",
+        "mutationPosition": 42,
+        "referenceNucleotide": "T",
+        "alternateNucleotide": "C",
+        "mutationType": "Synonymous",
+        "annotation": "Benign synonymous polymorphism",
+        "conservationScore": 0.16,
+        "alleleFrequency": 0.15
+      }
+    }
+  ]
+}
